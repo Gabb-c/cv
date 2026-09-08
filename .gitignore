@@ -1,0 +1,29 @@
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fls
+*.idx
+*.ilg
+*.ind
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+
+# latexmk
+*.fdb_latexmk
+*.xdv
+
+# compiled output
+src/*.pdf
+Gabriel_Da_Cunha_CV.pdf
+
+# editor / OS
+.vscode
+.idea
+.DS_Store

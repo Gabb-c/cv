@@ -27,3 +27,7 @@ Gabriel_Da_Cunha_CV.pdf
 .vscode
 .idea
 .DS_Store
+
+# browser automation snapshots
+.playwright-mcp/
+skills.yml

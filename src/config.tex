@@ -13,13 +13,15 @@
   colorlinks  = true,
   urlcolor    = accent,
   linkcolor   = accent,
-  pdftitle    = {Gabriel da Cunha -- Software Engineer CV},
+  pdftitle    = {Gabriel da Cunha -- Senior Software \& AI Engineer CV},
   pdfauthor   = {Gabriel da Cunha},
-  pdfsubject  = {Senior Full Stack Software Engineer Resume},
-  pdfkeywords = {TypeScript, JavaScript, Python, Go, Java, React, Next.js, NestJS, Node.js,
-                 GraphQL, REST, AWS, Azure, Docker, Kubernetes, Terraform, GitHub Actions,
-                 Microservices, Claude Code, OpenAI API, MCP, Pinecone, pgvector,
-                 Prompt Engineering, Datadog, PostgreSQL, MongoDB, Redis, Spring Boot, CI/CD},
+  pdfsubject  = {Senior Software \& AI Engineer Resume},
+  pdfkeywords = {TypeScript, JavaScript, Python, Java, React, Next.js, NestJS, Node.js,
+                 GraphQL, REST, AWS, AWS Lambda, Step Functions, EventBridge, SQS,
+                 Amazon Connect, Salesforce, Azure, Docker, Kubernetes, Terraform,
+                 GitHub Actions, Microservices, LLM, Anthropic Claude API, OpenAI API, MCP,
+                 RAG, Pinecone, pgvector, Prompt Engineering, Datadog, PostgreSQL, MongoDB,
+                 Redis, Spring Boot, CI/CD},
 }
 
 %----------SECTION FORMATTING----------
@@ -53,6 +55,12 @@
   \item
     \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
       \small#1 & #2 \\
+    \end{tabular*}\vspace{\resumeSubVSep}
+}
+\newcommand{\resumeEngagement}[2]{
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small #1} & \textit{\small #2} \\
     \end{tabular*}\vspace{\resumeSubVSep}
 }
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
